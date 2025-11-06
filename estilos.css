@@ -1,0 +1,66 @@
+
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 2rem;
+    border: 3px solid #333; /* Borde alrededor del contenedor */
+    border-radius: 10px;
+    background-color: rgb(15, 17, 15);
+}
+
+.menu li {
+    list-style: none;
+    background-color: rgb(15, 17, 15);
+    padding: 10px 30px;
+    margin: 10px 0;
+    width: 80%;
+    text-align: center;
+    border-radius: 20%;
+    border: 1px solid red; /* Borde alrededor de cada elemento li */
+}
+
+.menu li a {    
+    text-decoration: none;
+    color: rgb(222, 245, 220);
+    padding: 5px;
+}
+
+.menu li:hover {
+    background-color: brown;
+}
+
+@media (min-width: 768px){ 
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: 1fr 1fr;
+        justify-items: center;
+        border-radius: 10px;      
+    }
+
+    .menu li {
+        width: auto;
+        margin: 0 5px;
+    }
+}
+
+@media (min-width: 124px) {
+    .menu {
+        grid-template-columns: repeat(1, 1fr); /* Ajuste para mayor ancho */
+        background-color: rgba(4, 15, 17, 0.5); /* Color de fondo con transparencia */
+    }
+}
+
+.menu li {
+    margin: 20px;
+}
+    
+
+
+    
